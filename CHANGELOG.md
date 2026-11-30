@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.27.2 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [beeb590](https://github.com/corejslib/app/commit/beeb590); 👬 zdm)
+
+Compare with the previous release: [v1.27.1...v1.27.2](https://github.com/corejslib/app/compare/v1.27.1...v1.27.2)
+
 ### v1.27.1 (2026-11-28)
 
 **Bug fixes**:
