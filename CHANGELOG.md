@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.27.3 (2026-12-03)
+
+**Bug fixes**:
+
+- \[PATCH] fix: add class names (● [f950f4a](https://github.com/corejslib/app/commit/f950f4a); 👬 zdm)
+
+Compare with the previous release: [v1.27.2...v1.27.3](https://github.com/corejslib/app/compare/v1.27.2...v1.27.3)
+
 ### v1.27.2 (2026-11-30)
 
 **Other changes**:
