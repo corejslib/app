@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.27.4 (2026-12-04)
+
+**Bug fixes**:
+
+- \[PATCH] fix: pass inspect options to custom representations (● [770e787](https://github.com/corejslib/app/commit/770e787); 👬 zdm)
+
+Compare with the previous release: [v1.27.3...v1.27.4](https://github.com/corejslib/app/compare/v1.27.3...v1.27.4)
+
 ### v1.27.3 (2026-12-03)
 
 **Bug fixes**:
