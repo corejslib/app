@@ -5,5 +5,5 @@ dependencies: ~
 optionalDependencies: ~
 
 config:
-  name: ~
+  appName: ~
   shareTmpDir: true
