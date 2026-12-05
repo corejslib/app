@@ -1,5 +1,31 @@
 # Changelog
 
+### v1.28.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: add after-init component lifecycle hook (● [9b81e89](https://github.com/corejslib/app/commit/9b81e89); 👬 zdm)
+
+- \[MINOR] feat: add component post-initialization lifecycle (● [5dab01e](https://github.com/corejslib/app/commit/5dab01e); 👬 zdm)
+
+- \[MINOR] feat: add data directory creation helper (● [52c2de7](https://github.com/corejslib/app/commit/52c2de7); 👬 zdm)
+
+- \[MINOR] feat: rename env.name to env.appName (● [126002f](https://github.com/corejslib/app/commit/126002f); 👬 zdm)
+
+- \[MINOR] feat: rename env.root to env.rootDir (● [23d0aca](https://github.com/corejslib/app/commit/23d0aca); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: align cluster event publishing with event names (● [91dd0cf](https://github.com/corejslib/app/commit/91dd0cf); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename post-start component hooks (● [2652c4c](https://github.com/corejslib/app/commit/2652c4c); 👬 zdm)
+
+- \[PATCH] refactor: replace cluster ids with namespaces (● [cb22549](https://github.com/corejslib/app/commit/cb22549); 👬 zdm)
+
+Compare with the previous release: [v1.27.4...v1.28.0](https://github.com/corejslib/app/compare/v1.27.4...v1.28.0)
+
 ### v1.27.4 (2026-12-04)
 
 **Bug fixes**:
