@@ -4,5 +4,5 @@ optionalDependencies: ~
 
 config:
   enabled: true
-  id: ~
   url: ws://cluster:81/
+  namespace: ~
