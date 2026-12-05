@@ -1,6 +1,6 @@
 {
     "name": "@corejslib/app",
-    "version": "1.28.0",
+    "version": "1.28.1",
     "description": "Application framework",
     "keywords": [
         "application"
