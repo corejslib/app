@@ -1,5 +1,23 @@
 # Changelog
 
+### v1.28.2 (2026-12-06)
+
+**Bug fixes**:
+
+- \[PATCH] fix: await nginx shutdown before completing stop (● [cdea7fb](https://github.com/corejslib/app/commit/cdea7fb); 👬 zdm)
+
+- \[PATCH] fix: ensure nginx test releases mutex safely (● [7afed3d](https://github.com/corejslib/app/commit/7afed3d); 👬 zdm)
+
+- \[PATCH] fix: remove nginx destruction guard from test (● [5e620c0](https://github.com/corejslib/app/commit/5e620c0); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: migrate nginx to lifecycle manager (● [59ae4d3](https://github.com/corejslib/app/commit/59ae4d3); 👬 zdm)
+
+- \[PATCH] refactor: update nginx exit log capitalization (● [c959047](https://github.com/corejslib/app/commit/c959047); 👬 zdm)
+
+Compare with the previous release: [v1.28.1...v1.28.2](https://github.com/corejslib/app/compare/v1.28.1...v1.28.2)
+
 ### v1.28.1 (2026-12-05)
 
 **Bug fixes**:
