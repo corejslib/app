@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.29.1 (2026-12-08)
+
+**Other changes**:
+
+- chore: fix typo (● [f4b88dd](https://github.com/corejslib/app/commit/f4b88dd); 👬 zdm)
+
+Compare with the previous release: [v1.29.0...v1.29.1](https://github.com/corejslib/app/compare/v1.29.0...v1.29.1)
+
 ### v1.29.0 (2026-12-08)
 
 **New features**:
