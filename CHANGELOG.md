@@ -1,5 +1,43 @@
 # Changelog
 
+### v1.29.0 (2026-12-08)
+
+**New features**:
+
+- \[MINOR] feat: add api schema start hook (● [c358b0b](https://github.com/corejslib/app/commit/c358b0b); 👬 zdm)
+
+- \[MINOR] feat: add cluster message forwarding API (● [05e26b5](https://github.com/corejslib/app/commit/05e26b5); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix cluster events circular subscription (● [57a60a4](https://github.com/corejslib/app/commit/57a60a4); 👬 zdm)
+
+- \[PATCH] fix: fix cluster events forwarding (● [5450cb0](https://github.com/corejslib/app/commit/5450cb0), [6fbc92c](https://github.com/corejslib/app/commit/6fbc92c), [217dcaa](https://github.com/corejslib/app/commit/217dcaa), [428ae75](https://github.com/corejslib/app/commit/428ae75), [d5f3e19](https://github.com/corejslib/app/commit/d5f3e19); 👬 zdm)
+
+- \[PATCH] fix: route cluster events through forward endpoints (● [b01b9b0](https://github.com/corejslib/app/commit/b01b9b0); 👬 zdm)
+
+- \[PATCH] fix: use configured address for private HTTP server (● [9b2c20d](https://github.com/corejslib/app/commit/9b2c20d); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: extract cluster event forwarding (● [e24dfbb](https://github.com/corejslib/app/commit/e24dfbb); 👬 zdm)
+
+- \[PATCH] refactor: refactor api initialization (● [93569a0](https://github.com/corejslib/app/commit/93569a0); 👬 zdm)
+
+- \[PATCH] refactor: remove nginx component (● [42e9029](https://github.com/corejslib/app/commit/42e9029); 👬 zdm)
+
+- \[PATCH] refactor: remove nginx proxy setup from public HTTP server startup (● [7766efe](https://github.com/corejslib/app/commit/7766efe); 👬 zdm)
+
+- \[PATCH] refactor: rename api module.object to module.instance (● [5caa80a](https://github.com/corejslib/app/commit/5caa80a); 👬 zdm)
+
+**Other changes**:
+
+- chore: fix typo (● [aa3fe17](https://github.com/corejslib/app/commit/aa3fe17), [bb2f09e](https://github.com/corejslib/app/commit/bb2f09e); 👬 zdm)
+
+- chore: update comments (● [dbbdf20](https://github.com/corejslib/app/commit/dbbdf20); 👬 zdm)
+
+Compare with the previous release: [v1.28.2...v1.29.0](https://github.com/corejslib/app/compare/v1.28.2...v1.29.0)
+
 ### v1.28.2 (2026-12-06)
 
 **Bug fixes**:
