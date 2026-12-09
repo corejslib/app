@@ -1,5 +1,19 @@
 # Changelog
 
+### v1.29.2 (2026-12-09)
+
+**Bug fixes**:
+
+- \[PATCH] fix: add signals to the cluster and dbh init (● [5d601d0](https://github.com/corejslib/app/commit/5d601d0); 👬 zdm)
+
+- \[PATCH] fix: correct cluster publish routing and notification updates (● [c7ee01c](https://github.com/corejslib/app/commit/c7ee01c); 👬 zdm)
+
+- \[PATCH] fix: fix cluster events forwarding (● [165257e](https://github.com/corejslib/app/commit/165257e), [f1f4729](https://github.com/corejslib/app/commit/f1f4729); 👬 zdm)
+
+- \[PATCH] fix: fix cluster init (● [595e929](https://github.com/corejslib/app/commit/595e929); 👬 zdm)
+
+Compare with the previous release: [v1.29.1...v1.29.2](https://github.com/corejslib/app/compare/v1.29.1...v1.29.2)
+
 ### v1.29.1 (2026-12-08)
 
 **Other changes**:
