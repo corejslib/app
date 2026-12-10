@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.30.1 (2026-12-10)
+
+**Bug fixes**:
+
+- \[PATCH] fix: handle process destruction before app initialization (● [ef3ffb3](https://github.com/corejslib/app/commit/ef3ffb3); 👬 zdm)
+
+Compare with the previous release: [v1.30.0...v1.30.1](https://github.com/corejslib/app/compare/v1.30.0...v1.30.1)
+
 ### v1.30.0 (2026-12-10)
 
 **New features**:
