@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.30.0 (2026-12-10)
+
+**New features**:
+
+- \[MINOR] feat: add publisher option to cluster event forwarding (● [f18ccfe](https://github.com/corejslib/app/commit/f18ccfe); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: ignore malformed cluster event JSON (● [c474b2c](https://github.com/corejslib/app/commit/c474b2c); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove max listener configuration (● [6bd5638](https://github.com/corejslib/app/commit/6bd5638); 👬 zdm)
+
+Compare with the previous release: [v1.29.2...v1.30.0](https://github.com/corejslib/app/compare/v1.29.2...v1.30.0)
+
 ### v1.29.2 (2026-12-09)
 
 **Bug fixes**:
