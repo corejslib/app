@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.31.1 (2026-12-11)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove cluster websocket port (● [a221dca](https://github.com/corejslib/app/commit/a221dca); 👬 zdm)
+
+Compare with the previous release: [v1.31.0...v1.31.1](https://github.com/corejslib/app/compare/v1.31.0...v1.31.1)
+
 ### v1.31.0 (2026-12-11)
 
 **New features**:
