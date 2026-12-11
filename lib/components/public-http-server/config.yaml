@@ -6,7 +6,7 @@ optionalDependencies:
 
 config:
   address: 0.0.0.0
-  port: 80
+  port: 8080
   exclusive: true
 
   setRealIpFrom: [local, private]

@@ -6,7 +6,7 @@ optionalDependencies:
 
 config:
   address: 0.0.0.0
-  port: 81
+  port: 80
   exclusive: true
 
   setRealIpFrom: [local, private]
@@ -16,7 +16,7 @@ config:
 
   nginx:
     enabled: false
-    port: 81
+    port: 8080
     serverNames: ~
 
     server:
