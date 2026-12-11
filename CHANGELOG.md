@@ -1,5 +1,31 @@
 # Changelog
 
+### v1.32.0 (2026-12-11)
+
+**New features**:
+
+- \[MINOR] feat: add instance metadata to api schema (● [6d6a538](https://github.com/corejslib/app/commit/6d6a538); 👬 zdm)
+
+- \[MINOR] feat: configure service cli options from app config (● [6ec5178](https://github.com/corejslib/app/commit/6ec5178); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename api schema service type field to apiType (● [d8c8cc9](https://github.com/corejslib/app/commit/d8c8cc9); 👬 zdm)
+
+- \[PATCH] fix: use the configured service name in API schema (● [5c36291](https://github.com/corejslib/app/commit/5c36291); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: format public config validation call (● [da46f6e](https://github.com/corejslib/app/commit/da46f6e); 👬 zdm)
+
+- \[PATCH] refactor: rename the components service getter to serviceName (● [6f7be3a](https://github.com/corejslib/app/commit/6f7be3a); 👬 zdm)
+
+**Other changes**:
+
+- docs: format node environment option description (● [e745a1a](https://github.com/corejslib/app/commit/e745a1a); 👬 zdm)
+
+Compare with the previous release: [v1.31.1...v1.32.0](https://github.com/corejslib/app/compare/v1.31.1...v1.32.0)
+
 ### v1.31.1 (2026-12-11)
 
 **Bug fixes**:
