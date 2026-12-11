@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.31.0 (2026-12-11)
+
+**New features**:
+
+- \[MINOR] feat: add api /version method (● [9461cb9](https://github.com/corejslib/app/commit/9461cb9); 👬 zdm)
+
+- \[MINOR] feat: add control app startup using abort signal (● [04f4409](https://github.com/corejslib/app/commit/04f4409), [47f52c7](https://github.com/corejslib/app/commit/47f52c7), [e953ef6](https://github.com/corejslib/app/commit/e953ef6), [36eaa8e](https://github.com/corejslib/app/commit/36eaa8e); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix default ports (● [7b5d9cb](https://github.com/corejslib/app/commit/7b5d9cb), [8714845](https://github.com/corejslib/app/commit/8714845); 👬 zdm)
+
+- \[PATCH] fix: use docker healthcheck socket instead of configured port (● [217a6f9](https://github.com/corejslib/app/commit/217a6f9); 👬 zdm)
+
+Compare with the previous release: [v1.30.1...v1.31.0](https://github.com/corejslib/app/compare/v1.30.1...v1.31.0)
+
 ### v1.30.1 (2026-12-10)
 
 **Bug fixes**:
