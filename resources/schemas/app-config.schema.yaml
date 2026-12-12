@@ -9,7 +9,7 @@ properties:
 
   cli: { type: ["null", "object"] }
 
-  services:
+  environments:
     anyOf:
       - type: "null"
       - type: object
@@ -31,7 +31,7 @@ properties:
               minProperties: 1
               additionalProperties: false
 
-  defaultService: { type: ["null", string] }
+  defaultEnvironmentName: { type: ["null", string] }
 
   templates:
     anyOf:

@@ -1,9 +1,11 @@
 globalOptions:
-  service:
-    description: Application service name to start
+  environment:
+    short: e
+    description: Application environment name to start
     schema: { type: string, format: kebab-case }
 
   mode:
+    short: m
     description: Set application environment mode. Set `NODE_ENV` variable
     default: production
     schema:

@@ -1,6 +1,6 @@
 type: object
 properties:
-  services:
+  environments:
     anyOf:
       - type: "null"
       - type: object
@@ -22,7 +22,7 @@ properties:
               minProperties: 1
               additionalProperties: false
 
-  defaultService: { type: ["null", string] }
+  defaultEnvironmentName: { type: ["null", string] }
 
   components:
     anyOf:
