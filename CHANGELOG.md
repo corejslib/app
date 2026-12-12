@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.33.0 (2026-12-12)
+
+**New features**:
+
+- \[MINOR] feat: rename services to environments (● [c9e3ff0](https://github.com/corejslib/app/commit/c9e3ff0); 👬 zdm)
+
+Compare with the previous release: [v1.32.0...v1.33.0](https://github.com/corejslib/app/compare/v1.32.0...v1.33.0)
+
 ### v1.32.0 (2026-12-11)
 
 **New features**:
