@@ -1,5 +1,27 @@
 # Changelog
 
+### v1.34.0 (2026-12-13)
+
+**New features**:
+
+- \[MINOR] feat: add environment config name (● [e04437f](https://github.com/corejslib/app/commit/e04437f); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix env init log (● [b07f8d6](https://github.com/corejslib/app/commit/b07f8d6); 👬 zdm)
+
+- \[PATCH] fix: fix healthcheck start log (● [1d28c93](https://github.com/corejslib/app/commit/1d28c93); 👬 zdm)
+
+- \[PATCH] fix: use async load env (● [07f6294](https://github.com/corejslib/app/commit/07f6294); 👬 zdm)
+
+- \[PATCH] fix: validate healthcheck env (● [b318295](https://github.com/corejslib/app/commit/b318295); 👬 zdm)
+
+**Other changes**:
+
+- chore: fix typo (● [a69c996](https://github.com/corejslib/app/commit/a69c996); 👬 zdm)
+
+Compare with the previous release: [v1.33.0...v1.34.0](https://github.com/corejslib/app/compare/v1.33.0...v1.34.0)
+
 ### v1.33.0 (2026-12-12)
 
 **New features**:
