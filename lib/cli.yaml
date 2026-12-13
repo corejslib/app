@@ -12,6 +12,12 @@ globalOptions:
       type: string
       enum: [production, development]
 
+  config:
+    short: c
+    description: Environment config name
+    schema:
+      type: string
+
 commands:
   start:
     title: Start application
