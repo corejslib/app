@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.35.1 (2026-12-13)
+
+**Bug fixes**:
+
+- \[PATCH] fix: report public HTTP server host instead of port (● [4df75b5](https://github.com/corejslib/app/commit/4df75b5); 👬 zdm)
+
+Compare with the previous release: [v1.35.0...v1.35.1](https://github.com/corejslib/app/compare/v1.35.0...v1.35.1)
+
 ### v1.35.0 (2026-12-13)
 
 **New features**:
