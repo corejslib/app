@@ -1,0 +1,84 @@
+- $id: public-config
+  type: object
+  properties:
+    environments:
+      anyOf:
+        - type: "null"
+        - type: object
+          propertyNames: { type: string, format: kebab-case }
+          minProperties: 1
+          additionalProperties:
+            anyOf:
+              - type: "null"
+              - type: object
+                properties:
+                  components: { $ref: components }
+                minProperties: 1
+                additionalProperties: false
+
+    components: { $ref: components }
+
+  additionalProperties: false
+  required: []
+
+- $id: private-config
+  type: object
+  properties:
+    dependencies: { $ref: dependencies }
+
+    cli: { type: ["null", "object"] }
+
+    environments: { $ref: private-environments }
+
+    defaultEnvironmentName: { type: ["null", string] }
+
+    components: { $ref: components }
+  additionalProperties: false
+  required: [environments, defaultEnvironmentName]
+
+- $id: private-intermediate-config
+  type: object
+  properties:
+    dependencies: { $ref: dependencies }
+
+    cli: { type: ["null", "object"] }
+
+    environments: { $ref: private-environments }
+
+    defaultEnvironmentName: { type: ["null", string] }
+
+    components: { $ref: components }
+  additionalProperties: false
+  required: []
+
+- $id: dependencies
+  anyOf:
+    - type: "null"
+    - type: array
+      items: { type: string }
+      uniqueItems: true
+
+- $id: private-environments
+  type: object
+  propertyNames: { type: string, format: kebab-case }
+  minProperties: 1
+  additionalProperties:
+    type: object
+    properties:
+      requiredComponents:
+        type: object
+        propertyNames: { type: string, format: camel-case-strict }
+        minProperties: 1
+        additionalProperties: { type: boolean }
+      components: { $ref: components }
+    minProperties: 1
+    additionalProperties: false
+    required: [requiredComponents]
+
+- $id: components
+  anyOf:
+    - type: "null"
+    - type: object
+      propertyNames: { type: string, format: camel-case-strict }
+      additionalProperties:
+        type: ["null", object]
