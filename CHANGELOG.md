@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.34.1 (2026-12-13)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct listener and environment logging (● [dae06c5](https://github.com/corejslib/app/commit/dae06c5); 👬 zdm)
+
+Compare with the previous release: [v1.34.0...v1.34.1](https://github.com/corejslib/app/compare/v1.34.0...v1.34.1)
+
 ### v1.34.0 (2026-12-13)
 
 **New features**:
