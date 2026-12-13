@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.35.0 (2026-12-13)
+
+**New features**:
+
+- \[MINOR] feat: add required components config (● [70e7c61](https://github.com/corejslib/app/commit/70e7c61); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: replace info logging with standard log output (● [bac2213](https://github.com/corejslib/app/commit/bac2213); 👬 zdm)
+
+Compare with the previous release: [v1.34.1...v1.35.0](https://github.com/corejslib/app/compare/v1.34.1...v1.35.0)
+
 ### v1.34.1 (2026-12-13)
 
 **Bug fixes**:
