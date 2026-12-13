@@ -1,8 +1,12 @@
+- $id: env
+  type: object
+  properties:
+    DOCKER_HEALTHCHECK_SOCKET: { type: string, format: absolute-file-path }
+
 - $id: config
   type: object
   properties:
     enabled: { type: boolean }
     interval: { type: string, format: interval }
-
   additionalProperties: false
   required: [enabled, interval]
