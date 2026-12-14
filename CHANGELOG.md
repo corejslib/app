@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.35.2 (2026-12-14)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update HTTP server startup hostname options (● [7be0424](https://github.com/corejslib/app/commit/7be0424); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename address configuration to hostname (● [3c217a2](https://github.com/corejslib/app/commit/3c217a2); 👬 zdm)
+
+Compare with the previous release: [v1.35.1...v1.35.2](https://github.com/corejslib/app/compare/v1.35.1...v1.35.2)
+
 ### v1.35.1 (2026-12-13)
 
 **Bug fixes**:
