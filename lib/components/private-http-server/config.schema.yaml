@@ -1,7 +1,7 @@
 - $id: config
   type: object
   properties:
-    address: { type: string, format: ip-address }
+    hostname: { type: string, format: hostname }
     port: { type: integer, format: random-ip-port }
     exclusive: { type: boolean }
 
@@ -54,4 +54,4 @@
       required: [enabled, port, serverNames, server]
 
   additionalProperties: false
-  required: [address, port, exclusive, setRealIpFrom, realIpHeader, httpCompress, webSocketCompress, nginx]
+  required: [hostname, port, exclusive, setRealIpFrom, realIpHeader, httpCompress, webSocketCompress, nginx]

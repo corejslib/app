@@ -5,7 +5,7 @@ optionalDependencies:
   - nginxUpstream
 
 config:
-  address: 0.0.0.0
+  hostname: 0.0.0.0
   port: 8080
   exclusive: true
 
