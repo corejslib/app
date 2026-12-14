@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.35.3 (2026-12-14)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename server hostname options to address (● [fdba899](https://github.com/corejslib/app/commit/fdba899); 👬 zdm)
+
+Compare with the previous release: [v1.35.2...v1.35.3](https://github.com/corejslib/app/compare/v1.35.2...v1.35.3)
+
 ### v1.35.2 (2026-12-14)
 
 **Bug fixes**:
