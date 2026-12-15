@@ -1,8 +1,0 @@
-dependencies: ~
-
-optionalDependencies:
-  - cluster
-
-config:
-  enabled: false
-  url: ws://service-discovery/nginx/rpc
