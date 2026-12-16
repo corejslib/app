@@ -1,5 +1,19 @@
 # Changelog
 
+### v1.35.4 (2026-12-16)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix component schema (● [d460dbf](https://github.com/corejslib/app/commit/d460dbf); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: migrate nginx proxy configuration to service discovery metadata (● [74a8429](https://github.com/corejslib/app/commit/74a8429); 👬 zdm)
+
+- \[PATCH] refactor: rename nginx proxy configuration (● [d2ad673](https://github.com/corejslib/app/commit/d2ad673); 👬 zdm)
+
+Compare with the previous release: [v1.35.3...v1.35.4](https://github.com/corejslib/app/compare/v1.35.3...v1.35.4)
+
 ### v1.35.3 (2026-12-14)
 
 **Code refactoring**:
