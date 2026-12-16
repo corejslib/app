@@ -28,7 +28,7 @@
         - type: boolean
         - { type: string, format: digital-size }
 
-    nginx:
+    proxy:
       type: object
       properties:
         enabled: { type: boolean }
@@ -63,4 +63,4 @@
       required: [enabled, port, serverNames, server]
 
   additionalProperties: false
-  required: [address, port, exclusive, setRealIpFrom, realIpHeader, httpCompress, webSocketCompress, nginx]
+  required: [address, port, exclusive, setRealIpFrom, realIpHeader, httpCompress, webSocketCompress, proxy]

@@ -13,7 +13,7 @@ config:
   httpCompress: false
   webSocketCompress: false
 
-  nginx:
+  proxy:
     enabled: false
     port: 80
     serverNames: ~
