@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.35.5 (2026-12-17)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [c5290e5](https://github.com/corejslib/app/commit/c5290e5); 👬 zdm)
+
+Compare with the previous release: [v1.35.4...v1.35.5](https://github.com/corejslib/app/compare/v1.35.4...v1.35.5)
+
 ### v1.35.4 (2026-12-16)
 
 **Bug fixes**:
