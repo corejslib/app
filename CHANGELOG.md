@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.35.6 (2026-12-18)
+
+**Bug fixes**:
+
+- \[PATCH] fix: make local bucket uploads atomic (● [e63f6cc](https://github.com/corejslib/app/commit/e63f6cc); 👬 zdm)
+
+Compare with the previous release: [v1.35.5...v1.35.6](https://github.com/corejslib/app/compare/v1.35.5...v1.35.6)
+
 ### v1.35.5 (2026-12-17)
 
 **Code refactoring**:
