@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.37.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: log database and cluster connection events (● [898b157](https://github.com/corejslib/app/commit/898b157); 👬 zdm)
+
+Compare with the previous release: [v1.36.0...v1.37.0](https://github.com/corejslib/app/compare/v1.36.0...v1.37.0)
+
 ### v1.36.0 (2026-12-19)
 
 **New features**:
