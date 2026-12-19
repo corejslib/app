@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.36.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: rename environments to configurations (● [8b189dd](https://github.com/corejslib/app/commit/8b189dd); 👬 zdm)
+
+Compare with the previous release: [v1.35.6...v1.36.0](https://github.com/corejslib/app/compare/v1.35.6...v1.36.0)
+
 ### v1.35.6 (2026-12-18)
 
 **Bug fixes**:
