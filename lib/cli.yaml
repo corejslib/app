@@ -1,22 +1,22 @@
 globalOptions:
+  configuration:
+    short: c
+    description: Application configuration name
+    schema:
+      type: string
+
   environment:
     short: e
-    description: Application environment name to start
+    description: Environment config name
     schema: { type: string, format: kebab-case }
 
   mode:
     short: m
-    description: Set application environment mode. Set `NODE_ENV` variable
+    description: Environment mode. Set `NODE_ENV` variable
     default: production
     schema:
       type: string
       enum: [production, development]
-
-  config:
-    short: c
-    description: Environment config name
-    schema:
-      type: string
 
 commands:
   start:

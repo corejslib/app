@@ -1,7 +1,7 @@
 - $id: public-config
   type: object
   properties:
-    environments:
+    configurations:
       anyOf:
         - type: "null"
         - type: object
@@ -28,13 +28,13 @@
 
     cli: { type: ["null", "object"] }
 
-    environments: { $ref: private-environments }
+    configurations: { $ref: private-configurations }
 
-    defaultEnvironmentName: { type: ["null", string] }
+    defaultConfigurationName: { type: ["null", string] }
 
     components: { $ref: components }
   additionalProperties: false
-  required: [environments, defaultEnvironmentName]
+  required: [configurations, defaultConfigurationName]
 
 - $id: private-intermediate-config
   type: object
@@ -43,9 +43,9 @@
 
     cli: { type: ["null", "object"] }
 
-    environments: { $ref: private-environments }
+    configurations: { $ref: private-configurations }
 
-    defaultEnvironmentName: { type: ["null", string] }
+    defaultConfigurationName: { type: ["null", string] }
 
     components: { $ref: components }
   additionalProperties: false
@@ -58,7 +58,7 @@
       items: { type: string }
       uniqueItems: true
 
-- $id: private-environments
+- $id: private-configurations
   type: object
   propertyNames: { type: string, format: kebab-case }
   minProperties: 1
