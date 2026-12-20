@@ -1,14 +1,16 @@
 - $id: config
   type: object
   properties:
+    webHistoryRouter: { type: boolean }
     locations:
       anyOf:
         - type: "null"
         - type: object
-          additionalProperties:
+          propertyNames:
             anyOf:
-              - type: "null"
-              - { type: string, format: uri-reference }
+              - const: /
+              - { type: string, format: absolute-file-path }
+          additionalProperties: { type: string, format: uri-reference }
 
   additionalProperties: false
-  required: [locations]
+  required: [webHistoryRouter, locations]
