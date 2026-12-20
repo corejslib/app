@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.38.1 (2026-12-20)
+
+**Bug fixes**:
+
+- \[PATCH] fix: disable history api fallback (● [df31f26](https://github.com/corejslib/app/commit/df31f26); 👬 zdm)
+
+Compare with the previous release: [v1.38.0...v1.38.1](https://github.com/corejslib/app/compare/v1.38.0...v1.38.1)
+
 ### v1.38.0 (2026-12-20)
 
 **New features**:
