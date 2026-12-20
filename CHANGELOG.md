@@ -1,5 +1,31 @@
 # Changelog
 
+### v1.38.0 (2026-12-20)
+
+**New features**:
+
+- \[MINOR] feat: add webpack web history routing support (● [315b6de](https://github.com/corejslib/app/commit/315b6de); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct wildcard public route handling (● [03d9dd5](https://github.com/corejslib/app/commit/03d9dd5); 👬 zdm)
+
+- \[PATCH] fix: fix webpack component config (● [a93c00f](https://github.com/corejslib/app/commit/a93c00f); 👬 zdm)
+
+- \[PATCH] fix: harden webpack static file serving (● [bfc4784](https://github.com/corejslib/app/commit/bfc4784); 👬 zdm)
+
+- \[PATCH] fix: prevent trailing slash paths from resolving as files (● [824285c](https://github.com/corejslib/app/commit/824285c); 👬 zdm)
+
+- \[PATCH] fix: prevent web history routing access on missing accept headers (● [e2bb6eb](https://github.com/corejslib/app/commit/e2bb6eb); 👬 zdm)
+
+- \[PATCH] fix: rename webHistoryRouter to historyApiFallback (● [740cbed](https://github.com/corejslib/app/commit/740cbed); 👬 zdm)
+
+- \[PATCH] fix: serve webpack static root files correctly (● [d80fbdd](https://github.com/corejslib/app/commit/d80fbdd); 👬 zdm)
+
+- \[PATCH] fix: update oauth endpoint path (● [1470aa7](https://github.com/corejslib/app/commit/1470aa7); 👬 zdm)
+
+Compare with the previous release: [v1.37.0...v1.38.0](https://github.com/corejslib/app/compare/v1.37.0...v1.38.0)
+
 ### v1.37.0 (2026-12-19)
 
 **New features**:
