@@ -1,7 +1,7 @@
 - $id: config
   type: object
   properties:
-    webHistoryRouter: { type: boolean }
+    historyApiFallback: { type: boolean }
     locations:
       anyOf:
         - type: "null"
@@ -14,4 +14,4 @@
           minProperties: 1
 
   additionalProperties: false
-  required: [webHistoryRouter, locations]
+  required: [historyApiFallback, locations]

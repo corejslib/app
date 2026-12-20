@@ -4,6 +4,6 @@ dependencies:
 optionalDependencies: ~
 
 config:
-  webHistoryRouter: true
+  historyApiFallback: true
   locations:
     "/": "../frontend/www"
