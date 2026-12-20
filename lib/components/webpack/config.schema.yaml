@@ -11,6 +11,7 @@
               - const: /
               - { type: string, format: absolute-file-path }
           additionalProperties: { type: string, format: uri-reference }
+          minProperties: 1
 
   additionalProperties: false
   required: [webHistoryRouter, locations]
