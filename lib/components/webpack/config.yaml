@@ -4,6 +4,6 @@ dependencies:
 optionalDependencies: ~
 
 config:
-  historyApiFallback: false
+  historyApiFallback: true
   locations:
     "/": "../frontend/www"
