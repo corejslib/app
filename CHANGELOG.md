@@ -1,5 +1,15 @@
 # Changelog
 
+### v1.38.3 (2026-12-22)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct frontend email action URLs (● [966fd30](https://github.com/corejslib/app/commit/966fd30); 👬 zdm)
+
+- \[PATCH] fix: enable historyApiFallback by default (● [278aeed](https://github.com/corejslib/app/commit/278aeed); 👬 zdm)
+
+Compare with the previous release: [v1.38.2...v1.38.3](https://github.com/corejslib/app/compare/v1.38.2...v1.38.3)
+
 ### v1.38.2 (2026-12-22)
 
 **Bug fixes**:
