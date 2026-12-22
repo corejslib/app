@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.38.2 (2026-12-22)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct email and password recovery URLs (● [c8913b1](https://github.com/corejslib/app/commit/c8913b1); 👬 zdm)
+
+Compare with the previous release: [v1.38.1...v1.38.2](https://github.com/corejslib/app/compare/v1.38.1...v1.38.2)
+
 ### v1.38.1 (2026-12-20)
 
 **Bug fixes**:
