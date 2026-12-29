@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.39.0 (2026-12-29)
+
+**New features**:
+
+- \[MINOR] feat: add environment configuration to public config schema (● [0463aae](https://github.com/corejslib/app/commit/0463aae); 👬 zdm)
+
+Compare with the previous release: [v1.38.3...v1.39.0](https://github.com/corejslib/app/compare/v1.38.3...v1.39.0)
+
 ### v1.38.3 (2026-12-22)
 
 **Bug fixes**:
