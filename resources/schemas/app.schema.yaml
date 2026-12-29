@@ -1,6 +1,8 @@
 - $id: public-config
   type: object
   properties:
+    env: { $ref: env }
+
     configurations:
       anyOf:
         - type: "null"
@@ -74,6 +76,12 @@
     minProperties: 1
     additionalProperties: false
     required: [requiredComponents]
+
+- $id: env
+  anyOf:
+    - type: "null"
+    - type: object
+      additionalProperties: { type: string }
 
 - $id: components
   anyOf:
