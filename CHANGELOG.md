@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.40.1 (2026-12-31)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: pass oauth credentials as an options object (● [f50f233](https://github.com/corejslib/app/commit/f50f233); 👬 zdm)
+
+Compare with the previous release: [v1.40.0...v1.40.1](https://github.com/corejslib/app/compare/v1.40.0...v1.40.1)
+
 ### v1.40.0 (2026-12-31)
 
 **New features**:
