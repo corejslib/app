@@ -46,6 +46,12 @@ methods:
                 oauth_redirect_url: { type: string, format: url }
               additionalProperties: false
               required: [oauth_provider, oauth_code, oauth_redirect_url]
+            - type: object
+              properties:
+                oauth_provider: { const: google }
+                oauth_id_token: { type: string }
+              additionalProperties: false
+              required: [oauth_provider, oauth_id_token]
 
   set-locale:
     title: Set locale
