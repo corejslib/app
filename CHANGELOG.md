@@ -1,5 +1,15 @@
 # Changelog
 
+### v1.40.0 (2026-12-31)
+
+**New features**:
+
+- \[MINOR] feat: add google id token verification (● [8cbe94c](https://github.com/corejslib/app/commit/8cbe94c); 👬 zdm)
+
+- \[MINOR] feat: add Google OAuth ID token authentication (● [ae20ca3](https://github.com/corejslib/app/commit/ae20ca3); 👬 zdm)
+
+Compare with the previous release: [v1.39.0...v1.40.0](https://github.com/corejslib/app/compare/v1.39.0...v1.40.0)
+
 ### v1.39.0 (2026-12-29)
 
 **New features**:
